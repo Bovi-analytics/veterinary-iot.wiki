@@ -4,3 +4,5 @@ Hi Miel, Martin, good that we talked to each other yesterday. Enclosed for infor
 
 ![image](https://user-images.githubusercontent.com/11962529/223129568-d6d3c835-014a-4681-8540-8b54d77f63fd.png)
 ![image](https://user-images.githubusercontent.com/11962529/223129541-abc2644b-8767-433f-8be8-e2550c83750a.png)
+
+Needs are in ppb range for NH3
